@@ -15,7 +15,7 @@ This repository is not the main Bars Across application repository. It exists on
 
 ## Source Of Truth
 
-For product, engineering, and repository-wide Bars Across context, use the main Bars Across repository `AGENTS.md` file.
+For product, engineering, and repository-wide Bars Across context, use the main Bars Across repository's `AGENTS.md`.
 
 This repo should reference that file when needed, not duplicate it.
 

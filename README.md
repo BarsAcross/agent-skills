@@ -7,7 +7,7 @@ It is intentionally narrow in scope:
 - Keep lightweight repository docs here.
 - Do not copy product requirements, architecture notes, or general agent context from the main Bars Across repository into this folder.
 
-For Bars Across product and engineering context, use the main Bars Across repository `AGENTS.md` file.
+For Bars Across product and engineering context, use the main Bars Across repository's `AGENTS.md`.
 
 ## Structure
 
