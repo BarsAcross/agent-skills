@@ -1,0 +1,30 @@
+# Bars Across Skills
+
+This repository stores reusable AI-agent skills for Bars Across workflows.
+
+It is intentionally narrow in scope:
+- Keep skill packages here.
+- Keep lightweight repository docs here.
+- Do not copy product requirements, architecture notes, or general agent context from the main Bars Across repository into this folder.
+
+For Bars Across product and engineering context, use the main Bars Across repository `AGENTS.md` file.
+
+## Structure
+
+- One directory per skill
+- Each skill should have a `SKILL.md`
+- Skill-specific support files can live alongside the skill, for example helper docs or agent prompts
+
+## Current Skills
+
+- `ba-branch-creation`
+  - Creates a fresh git branch safely after verifying the worktree is clean and the base branch is updated.
+- `ba-code-push`
+  - Pushes the current branch to origin and opens the PR creation URL when git provides one for non-default branches.
+
+## Repo Rules
+
+- This repo is for skills only.
+- Do not store planning notes like `SKILLS-PLAN.md`.
+- Do not duplicate the main Bars Across repository's `AGENTS.md` here.
+- If a skill depends on Bars Across repo context, reference the main Bars Across repository guidance instead of copying its content.
