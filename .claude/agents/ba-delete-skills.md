@@ -1,0 +1,1 @@
+../../ba-delete-skills/SKILL.md

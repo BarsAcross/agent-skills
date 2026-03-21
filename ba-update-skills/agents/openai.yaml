@@ -1,0 +1,9 @@
+interface:
+  display_name: "BA Update Skills"
+  short_description: "Update installed skills from GitHub"
+  icon_small: "./assets/ba-small.svg"
+  icon_large: "./assets/ba.png"
+  default_prompt: "Use $ba-update-skills to update one or more installed skills from their GitHub source for Codex, Claude Code, or both."
+
+policy:
+  allow_implicit_invocation: true

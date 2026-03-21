@@ -22,6 +22,14 @@ For Bars Across product and engineering context, use the main Bars Across reposi
   - Creates a fresh git branch safely after verifying the worktree is clean and the base branch is updated.
 - `ba-code-push`
   - Pushes the current branch to origin and opens the PR creation URL when git provides one for non-default branches.
+- `ba-install-skills`
+  - Installs one or many skills from a GitHub repo for Codex, Claude Code, or both.
+- `ba-update-skills`
+  - Updates one or many installed skills from their GitHub source for Codex, Claude Code, or both.
+- `ba-sync-skills`
+  - Installs missing skills and asks before updating existing ones from a GitHub repo.
+- `ba-delete-skills`
+  - Deletes one or many installed skills by skill name or GitHub repo for Codex, Claude Code, or both.
 
 ## Claude Code
 
