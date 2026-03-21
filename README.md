@@ -14,6 +14,7 @@ For Bars Across product and engineering context, use the main Bars Across reposi
 - One directory per skill
 - Each skill should have a `SKILL.md`
 - Skill-specific support files can live alongside the skill, for example helper docs or agent prompts
+- `.claude/agents/` contains Claude Code subagent entrypoints, symlinked to the canonical `SKILL.md` files to avoid duplicated instructions
 
 ## Current Skills
 
@@ -21,6 +22,18 @@ For Bars Across product and engineering context, use the main Bars Across reposi
   - Creates a fresh git branch safely after verifying the worktree is clean and the base branch is updated.
 - `ba-code-push`
   - Pushes the current branch to origin and opens the PR creation URL when git provides one for non-default branches.
+
+## Claude Code
+
+- This repo includes project-level Claude Code subagents in `.claude/agents/`.
+- Each Claude subagent file is a symlink to the corresponding skill `SKILL.md`, so Codex and Claude share one instruction source.
+- To install these as user-level Claude Code subagents on a machine, symlink them into `~/.claude/agents/`:
+
+```bash
+mkdir -p ~/.claude/agents
+ln -sfn "/path/to/agent-skills/ba-branch-creation/SKILL.md" ~/.claude/agents/ba-branch-creation.md
+ln -sfn "/path/to/agent-skills/ba-code-push/SKILL.md" ~/.claude/agents/ba-code-push.md
+```
 
 ## Repo Rules
 
