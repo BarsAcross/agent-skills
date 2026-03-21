@@ -1,0 +1,1 @@
+../../ba-install-skills/SKILL.md
