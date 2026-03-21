@@ -32,6 +32,8 @@ description: Install one or more skills from a GitHub repository for Codex, Clau
 - Manage files directly instead of delegating to another installer so the behavior stays the same for Codex and Claude.
 - For Claude installs, keep the agent symlink pointed at the local installed skill folder, never at the temp clone.
 - Do not overwrite existing installs in this skill.
+- When checking whether a named skill is already installed, inspect only `~/.codex/skills/<skill-name>` and `~/.claude/skills/<skill-name>`.
+- Never scan the full home directory or unrelated locations such as cloud-drive mounts.
 
 ## Typical Commands
 

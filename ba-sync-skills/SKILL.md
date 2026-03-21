@@ -30,6 +30,8 @@ description: Sync one or more skills from a GitHub repository for Codex, Claude 
 - Ask before replacing any existing install.
 - If the user declines an update, leave that install untouched and continue with the rest.
 - Keep Claude installs under `~/.claude/skills/` and Claude agent entrypoints under `~/.claude/agents/`.
+- When checking whether a named skill is already installed, inspect only `~/.codex/skills/<skill-name>` and `~/.claude/skills/<skill-name>`.
+- Never scan the full home directory or unrelated locations such as cloud-drive mounts.
 
 ## Typical Commands
 

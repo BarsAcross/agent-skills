@@ -7,11 +7,17 @@ description: Delete one or more installed skills for Codex, Claude Code, or both
 
 ## Workflow
 
-1. Ask which target to manage if the user did not specify one: `Codex`, `Claude`, or `both`.
+1. Resolve the target first:
+   - if the user specified `Codex`, `Claude`, or `both`, use that
+   - if the user named installed skills but did not specify a target, inspect only these exact paths:
+     - `~/.codex/skills/<skill-name>`
+     - `~/.claude/skills/<skill-name>`
+   - if all named skills exist only under one target, infer that target instead of asking
+   - otherwise ask which target to manage
 2. Resolve the installed skills to delete:
    - if the user named skills, match those names against installed target paths
-   - if the user gave a repo, first match installed `.skill-source.json` repo metadata
-3. If repo metadata does not identify any installed skills, clone the repo into a temporary directory, discover its skills, and fall back to matching by installed skill directory names.
+   - if the user gave a repo, first match installed `.skill-source.json` repo metadata inside the selected target roots
+3. If repo metadata does not identify any installed skills, clone the repo into a temporary directory, discover its skills, and fall back to matching by installed skill directory names inside the selected target roots.
 4. If no installed skills match, report that clearly and stop.
 5. Show the exact installed target paths that will be removed and ask for confirmation.
 6. Delete by target:
@@ -25,6 +31,8 @@ description: Delete one or more installed skills for Codex, Claude Code, or both
 - Never delete by fuzzy path matching.
 - For Claude, remove the agent symlink only if it resolves to the matching skill.
 - Require confirmation before deleting anything.
+- Never scan the full home directory or unrelated locations such as cloud-drive mounts.
+- Only inspect the exact installed target roots and exact candidate skill paths.
 
 ## Typical Commands
 
