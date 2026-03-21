@@ -1,0 +1,9 @@
+interface:
+  display_name: "BA Sync Skills"
+  short_description: "Install missing skills and update existing ones"
+  icon_small: "./assets/ba-small.svg"
+  icon_large: "./assets/ba.png"
+  default_prompt: "Use $ba-sync-skills to install missing skills and optionally update existing ones from a GitHub repo for Codex, Claude Code, or both."
+
+policy:
+  allow_implicit_invocation: true

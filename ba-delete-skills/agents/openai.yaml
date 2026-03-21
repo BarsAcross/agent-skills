@@ -1,0 +1,9 @@
+interface:
+  display_name: "BA Delete Skills"
+  short_description: "Delete installed skills for Codex or Claude"
+  icon_small: "./assets/ba-small.svg"
+  icon_large: "./assets/ba.png"
+  default_prompt: "Use $ba-delete-skills to remove one or more installed skills for Codex, Claude Code, or both."
+
+policy:
+  allow_implicit_invocation: true
