@@ -1,0 +1,7 @@
+interface:
+  display_name: "BA Branch Creation"
+  short_description: "Create clean git branches safely"
+  default_prompt: "Use $ba-branch-creation to create a fresh branch for this task after verifying the repo is clean."
+
+policy:
+  allow_implicit_invocation: true
