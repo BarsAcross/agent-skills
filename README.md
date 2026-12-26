@@ -21,7 +21,7 @@ For Bars Across product and engineering context, use the main Bars Across reposi
 - `ba-branch-creation`
   - Creates a fresh git branch safely after verifying the worktree is clean and the base branch is updated.
 - `ba-code-push`
-  - Pushes the current branch to origin and opens the PR creation URL when git provides one for non-default branches.
+  - Pushes the current branch to origin. For feature branches, it reuses an open PR or creates one with GitHub CLI, falling back to the browser when needed.
 - `ba-install-skills`
   - Installs one or many skills from a GitHub repo for Codex, Claude Code, or both.
 - `ba-update-skills`
